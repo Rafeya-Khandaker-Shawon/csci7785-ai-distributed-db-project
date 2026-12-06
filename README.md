@@ -2,7 +2,7 @@
 ## Mini Research & Programming Project: AI-Assisted Distributed Database Design
 
 ### Overview
-This repository contains the database schemas, sample datasets, verification queries, and documentation for **Part B (Option 1 — AI-Assisted Database Design)** and **Part C (Evaluation & Reflection)**. Using a **Multi-Region Online Shopping Platform** (`CA-WEST`, `CA-EAST`, `US-WEST`) as the application domain, we generated an initial 3NF relational schema in MySQL using an AI assistant, critically evaluated its limitations for distributed deployment, and refactored it to support collision-free UUID primary keys and region-aligned horizontal fragmentation.
+This repository contains the database schemas, sample datasets, verification queries, and documentation for **Part A (Research)** **Part B (Option 1 — AI-Assisted Database Design)** and **Part C (Evaluation & Reflection)**. Using a **Multi-Region Online Shopping Platform** (`CA-WEST`, `CA-EAST`, `US-WEST`) as the application domain, we generated an initial 3NF relational schema in MySQL using an AI assistant, critically evaluated its limitations for distributed deployment, and refactored it to support collision-free UUID primary keys and region-aligned horizontal fragmentation.
 
 ---
 
