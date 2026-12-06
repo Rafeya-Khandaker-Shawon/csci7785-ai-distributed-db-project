@@ -37,6 +37,7 @@ This repository contains the database schemas, sample datasets, verification que
    ```
 2. Log in to MySQL and execute the scripts in order:
    ```bash
+   mysql -u root -p < sql/01_ai_raw_schema.sql
    mysql -u root -p < sql/02_final_schema.sql
    mysql -u root -p < sql/03_seed_data.sql
    mysql -u root -p < sql/04_test_queries.sql
