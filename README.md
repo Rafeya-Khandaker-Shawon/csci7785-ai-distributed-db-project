@@ -81,4 +81,4 @@ Uncommenting and running Tests A–E verifies that MySQL enforces distributed sh
 * **Test C (`chk_inventory_reserved`):** Fails with `ERROR 3819` if `quantity_reserved > quantity_on_hand`.
 * **Test D (`chk_orders_total`):** Fails with `ERROR 3819` if `total_amount != subtotal_amount - discount_amount + tax_amount + shipping_amount`.
 * **Test E (`chk_payments_last4`):** Fails with `ERROR 3819` if `card_last4` is not 4 numeric digits.
-* **Test F an order from `CA-WEST` can be fulfilled from the `US-WEST` warehouse.
+* **Test F** an order from `CA-WEST` can be fulfilled from the `US-WEST` warehouse.
